@@ -37,8 +37,11 @@ Figure 1's labels, and Table A5 set to break across pages. Three bibliography
 entries that the text never cited (Crawford and Sobel; Myerson and Satterthwaite;
 Ochs and Roth) no longer appear.
 
-The organizers' `proceedings.tex` is not in this repository. Copy it unchanged
-from their template into `pmlr/`, then run `latexmk -pdf main.tex` there.
+The files prepared for upload are [the final PDF](pmlr/glee_pmlr_final.pdf) and
+[the source ZIP](pmlr/glee_pmlr_sources.zip). The ZIP also holds the organizers'
+unchanged `proceedings.tex`; to build, extract it in a new folder and run
+`latexmk -pdf main.tex` there. The signed publication agreement is private and
+is not kept in this repository.
 
 ## Changes in response to the reviews
 

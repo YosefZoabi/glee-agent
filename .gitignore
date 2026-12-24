@@ -33,6 +33,8 @@ paper/*.log
 paper/build/
 paper/submitted/*.log
 paper/submitted/build/
+paper/pmlr/*.log
+paper/pmlr/main.pdf
 # Private history exports, regardless of where a local analysis is run.
 human_*.json
 joined*.json

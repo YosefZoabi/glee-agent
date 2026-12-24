@@ -26,6 +26,20 @@ camera-ready) and that no bitmap fonts are embedded. It never overwrites the
 committed PDF. Building needs pdfLaTeX with the Latin Modern fonts (`lmodern`);
 Poppler's `pdftotext` and `pdffonts` enable the text and font checks.
 
+## PMLR version
+
+[pmlr/](pmlr/) holds the source for the Proceedings of Machine Learning Research.
+`python paper/make_pmlr.py` derives `pmlr/main.tex` and `pmlr/fig_noise.tex` from
+the camera-ready, so the prose, numbers, title and abstract are the same. What
+changes is the format: the `jmlr` class, the author block, added keywords,
+author-year citations from `pmlr/references.bib`, larger-class adjustments to
+Figure 1's labels, and Table A5 set to break across pages. Three bibliography
+entries that the text never cited (Crawford and Sobel; Myerson and Satterthwaite;
+Ochs and Roth) no longer appear.
+
+The organizers' `proceedings.tex` is not in this repository. Copy it unchanged
+from their template into `pmlr/`, then run `latexmk -pdf main.tex` there.
+
 ## Changes in response to the reviews
 
 | Reviewer point | Change |

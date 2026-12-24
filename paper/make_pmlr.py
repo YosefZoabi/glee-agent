@@ -51,8 +51,8 @@ PREAMBLE = r"""\documentclass[pmlr]{jmlr}
 \end{abstract}
 
 \begin{keywords}
-agent evaluation; live competitions; rating systems; behavioral auditing;
-bargaining; negotiation; persuasion
+agent evaluation, live competitions, rating systems, behavioral auditing,
+bargaining, negotiation, persuasion
 \end{keywords}
 
 %(body)s
